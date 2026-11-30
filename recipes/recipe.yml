@@ -48,6 +48,7 @@ modules:
       install-weak-deps: false
       packages:
         - NetworkManager
+        - NetworkManager-openvpn
         - NetworkManager-wifi
         - wpa_supplicant
         - iwlwifi-mvm-firmware
